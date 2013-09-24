@@ -1,1 +1,1 @@
-Welcome to the Console wiki!
+Welcome to the Sitecore PowerShell Extensions Wiki!
