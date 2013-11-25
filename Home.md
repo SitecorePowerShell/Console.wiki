@@ -6,4 +6,4 @@ SPE provides a robust environment for automating tasks within Sitecore.
 - Release Notes
 - Installation Guide
 - User Manual
-- Issues Tracker
+- [Issues Tracker](https://github.com/SitecorePowerShell/Console/issues?state=open)
