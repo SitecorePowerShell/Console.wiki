@@ -13,6 +13,7 @@ As with all module, you should have a checklist to confirm that your release is 
 * Console appears without JavaScript errors
 * Syntax highlighting works
 * Command output is properly rendered
+* Confirm help dialog appears
 
 ### ISE
 
@@ -20,6 +21,7 @@ As with all module, you should have a checklist to confirm that your release is 
 * Syntax highlighting works
 * Autocomplete loads
 * Snippets work
+* Confirm help dialog appears
 
 ### Reports
 
@@ -27,6 +29,7 @@ As with all module, you should have a checklist to confirm that your release is 
 * Report can be exported
 * Report can be filtered
 * Double click a row opens the item
+* Verify reports appear when in a given role
 
 ### Tools
 
