@@ -1,0 +1,30 @@
+As with all module, you should have a checklist to confirm that your release is ready for Prime Time. Outlined below are a list of ideas on what should be verified before a release is ready to be published.
+
+## Installation
+
+* Readme is up-to-date and accurate
+* Roles are installed
+* Files do not include development configs
+
+## Interfaces
+
+### Console
+
+* Console appears without JavaScript errors
+* Syntax highlighting works
+* Command output is properly rendered
+
+### ISE
+
+* ISE appears without JavaScript errors
+* Syntax highlighting works
+* Autocomplete loads
+* Snippets work
+
+### Reports
+
+* Run a report and the ListView appears without error
+* Report can be exported
+* Report can be filtered
+* Double click a row opens the item
+
