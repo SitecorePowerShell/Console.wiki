@@ -39,6 +39,10 @@ As with all module, you should have a checklist to confirm that your release is 
 
 * Run unit tests
 
+## Remoting Module
+
+* Ensure scripts in repo can connect.
+
 ## Update Center - 9.x
 
 * Ensure the version appears
