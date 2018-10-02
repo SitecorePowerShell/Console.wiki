@@ -38,3 +38,7 @@ As with all module, you should have a checklist to confirm that your release is 
 ### Tests
 
 * Run unit tests
+
+## Update Center - 9.x
+
+* Ensure the version appears
